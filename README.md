@@ -190,10 +190,14 @@ DELETE /api/enroll/:courseId
 
 ## 👨‍💻 Author
 
-**Hilbert Space**
+**Monika Kasi**
 
 ---
 
 ## 📄 License
 
 This project is developed for educational and internship purposes.
+
+## Intern ID
+
+CITS6606
