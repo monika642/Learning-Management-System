@@ -1,4 +1,4 @@
-# 🎓 Learning Management System (LMS)
+\# 🎓 Learning Management System (LMS)
 
 A full-stack Learning Management System built using **Node.js, Express.js, MongoDB, HTML, CSS, JavaScript, and Bootstrap**.
 
